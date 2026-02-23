@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posts</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1 class="title">Posts</h1>
+
+  <div class="toolbar">
+    <select id="tagSelect">
+      <option  value="">--Tag sec--</option>
+    </select>
+  </div>
+
+
+  <div id="posts-container" class="posts-container">
+
+  </div>
+
+
+  <template id="post-template">
+    <div class="post">
+      <h2 class="post-title"></h2>
+      <p class="post-body"></p>
+
+      <div class="tags"></div>
+
+      <div class="post-info">
+        <span class="likes"></span>
+        <span class="dislikes"></span>
+        <span class="views"></span>
+      </div>
+    </div>
+  </template>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
